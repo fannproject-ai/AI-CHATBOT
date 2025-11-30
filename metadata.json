@@ -1,0 +1,7 @@
+{
+  "name": "AI Talk Friend",
+  "description": "Seorang sahabat AI yang empatik untuk curhat sekaligus asisten cerdas untuk tugas teknis, coding, dan analisis. Menggunakan Gemini API dengan streaming response.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
